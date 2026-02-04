@@ -1,0 +1,39 @@
+"<!DOCTYPE html>
+<html lang=""zh-TW"">
+<head>
+    <meta charset=""UTF-8"">
+    <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+    <title>幸福智多星 - 對話空間</title>
+    <style>
+        body { font-family: sans-serif; background: #f5f5f5; margin: 0; display: flex; flex-direction: column; height: 100vh; }
+        header { background: #d68a5a; color: white; padding: 15px; text-align: center; font-weight: bold; }
+        .chat-container { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 15px; }
+        .bubble { max-width: 80%; padding: 12px 16px; border-radius: 20px; font-size: 0.95em; line-height: 1.4; }
+        .bot { background: white; align-self: flex-start; color: #333; border-bottom-left-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .user { background: #e0b090; align-self: flex-end; color: white; border-bottom-right-radius: 5px; }
+        .video-card { background: white; border-radius: 15px; overflow: hidden; margin-top: 10px; width: 200px; }
+        .input-area { background: white; padding: 15px; display: flex; gap: 10px; border-top: 1px solid #ddd; }
+        input { flex: 1; border: 1px solid #ddd; padding: 10px; border-radius: 25px; outline: none; }
+        button { background: #d68a5a; color: white; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <header>幸福智多星：天使校長在線</header>
+    <div class=""chat-container"">
+        <div class=""bubble bot"">你好！我是天使校長。今天想解決什麼烘焙難題呢？</div>
+        <div class=""bubble user"">我吃麵包會漲氣怎麼辦？</div>
+        <div class=""bubble bot"">
+            別擔心，這通常是發酵不完全造成的。建議嘗試「低溫長時發酵」。這是我為您準備的科學解析影片：
+            <div class=""video-card"">
+                <img src=""https://via.placeholder.com/200x120/d68a5a/fff?text=不漲氣影片"" style=""width:100%;"">
+                <div style=""padding:10px; font-size:0.8em;"">點擊觀看：發酵的科學</div>
+            </div>
+        </div>
+    </div>
+    <div class=""input-area"">
+        <input type=""text"" placeholder=""輸入問題..."">
+        <button>➤</button>
+    </div>
+</body>
+</html>
+"
